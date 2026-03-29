@@ -1,0 +1,19 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Secrets (never commit)
+*.p12
+*.mobileprovision
+*.certSigningRequest
+
+# Claude
+.claude/
